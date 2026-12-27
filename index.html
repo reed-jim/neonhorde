@@ -92,6 +92,7 @@ figcaption{padding:12px 16px 14px;font-size:19px;color:var(--soft);border-top:1p
 ul{list-style:none;padding:0;display:grid;gap:10px;margin-top:26px;font-size:22px}
 li{padding-left:30px;position:relative}
 li:before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;transform:rotate(45deg);background:var(--gold)}
+.priv{display:inline-block;padding:10px 6px;margin:-10px -6px;color:#e8b765;text-decoration:underline;text-underline-offset:3px}
 footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-size:18px;border-top:1px solid var(--line)}
 
 @media(max-width:900px){
@@ -201,8 +202,8 @@ footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-s
  <a class="btn big" href="https://play.google.com/store/apps/details?id=com.neonhorde.defense&amp;utm_source=website&amp;utm_campaign=bottom&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dbottom" data-place="bottom"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z" fill="currentColor"/></svg>See it on Google Play</a>
 </section>
 </main>
-<footer>Rollhorde, for Android. All pictures are from the game. Google Play is a trademark of Google LLC.</footer>
-<div class="consent" role="region" aria-label="Visit counting" hidden><p>May we count your visit? Uses Google Analytics cookies.</p><button data-v="no">No</button><button data-v="yes">Yes</button></div>
+<footer>Rollhorde, for Android. All pictures are from the game. Google Play is a trademark of Google LLC. <a class="priv" href="https://reed-jim.github.io/neonhorde/privacy/">Privacy Policy</a></footer>
+<div class="consent" role="region" aria-label="Visit counting" hidden><p>May we count your visit? Uses Google Analytics cookies. <a class="priv" href="https://reed-jim.github.io/neonhorde/privacy/">Privacy</a></p><button data-v="no">No</button><button data-v="yes">Yes</button></div>
 
 <script>
 // Counting with Firebase: the web app "Rollhorde web page" in the project neon-horde (this is public, not a password). Without a measurementId nothing is loaded, asked or sent.
