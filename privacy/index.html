@@ -1,110 +1,115 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Neon Horde: Tower Defense – Privacy Policy</title>
-<meta name="description" content="Privacy policy for the mobile game Neon Horde: Tower Defense by IRONLOOP.">
+<title>Rollhorde: Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Android game Rollhorde (formerly Neon Horde: Tower Defense) and its website, by IRONLOOP.">
+<meta name="theme-color" content="#0b0a0c">
+<link rel="icon" href="../img/icon.png">
 <style>
-  :root { --bg: #070a16; --panel: #0d1226; --text: #dfe6f7; --muted: #9aa6c4; --accent: #37e8ff; --line: #1f2a4d; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
-  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; color: #fff; letter-spacing: 0.5px; }
-  h2 { font-size: 20px; margin: 34px 0 8px; color: var(--accent); }
-  p, li { color: var(--text); }
-  .meta { color: var(--muted); margin: 0 0 26px; }
-  .box { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; }
-  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
-  th { color: var(--muted); font-weight: 600; }
-  a { color: var(--accent); }
-  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+@font-face{font-family:Raj;font-weight:500;src:url(../fonts/Rajdhani-Medium.ttf);font-display:swap}
+@font-face{font-family:Raj;font-weight:700;src:url(../fonts/Rajdhani-Bold.ttf);font-display:swap}
+*{box-sizing:border-box;margin:0}
+html{background:#0b0a0c}
+body{font:500 20px/1.55 Raj,system-ui,sans-serif;color:#e4d9c6;background:#0b0a0c}
+main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+.name{display:block;width:210px;margin:0 0 34px -4px}
+.name img{display:block;width:100%}
+h1{font-size:clamp(38px,6vw,54px);line-height:1;color:#f5eddc}
+h2{font-size:28px;line-height:1.15;margin:44px 0 10px;color:#e8b765}
+p+p,ul,ul+p{margin-top:12px}dl+p{margin-top:16px}
+.meta{color:#b9ae9c;margin:12px 0 28px}
+.box{background:#131116;border:1px solid #7a5f35;padding:18px 22px}
+b{color:#f5eddc;font-weight:700}
+ul{padding-left:22px}
+li{margin-top:6px}
+li::marker{color:#e8b765}
+a{color:#e8b765;text-underline-offset:3px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #e8b765;outline-offset:4px}
+dl{margin-top:14px;border-top:1px solid #3a3024}
+dl div{padding:14px 0;border-bottom:1px solid #3a3024}
+dt{font-weight:700;color:#f5eddc}
+footer{margin-top:52px;color:#978b77;font-size:18px}
 </style>
 </head>
 <body>
 <main>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Neon Horde: Tower Defense &middot; by IRONLOOP &middot; Last updated: December 12, 2026</p>
+<a class="name" href="../"><img src="../img/name.webp" alt="Rollhorde, to the start page"></a>
+<h1>Privacy Policy</h1>
+<p class="meta">Rollhorde (formerly Neon Horde: Tower Defense), by IRONLOOP. Last updated: December 27, 2026</p>
 
-  <div class="box">
-    <strong>In short:</strong> Neon Horde is a paid, offline game with no ads, no in-app purchases and no accounts.
-    We do not ask for your name, email, contacts, photos or location. Your progress is saved only on your device.
-    To find and fix crashes and to improve game balance, the game sends anonymous usage and crash data to
-    Google Firebase. We never sell your data.
-  </div>
+<div class="box">
+<p><b>In short:</b> Rollhorde has no ads, and you do not need an account to play. The game sends usage and crash data to Google Firebase so we can fix problems and balance the game. If you sign in to Google Play Games, your progress is also saved in your own Google account. Our website counts visits only if you say Yes. We never sell your data.</p>
+</div>
 
-  <h2>1. Who we are</h2>
-  <p>This policy covers the mobile game <strong>Neon Horde: Tower Defense</strong> (package
-  <code>com.neonhorde.defense</code>), published by IRONLOOP ("we", "us"). If you have any question about your data,
-  contact us at the email address in section 9.</p>
+<h2>1. What this policy covers</h2>
+<p>This policy covers the Android game Rollhorde (package com.neonhorde.defense), including earlier versions named Neon Horde: Tower Defense, and its website at <a href="https://reed-jim.github.io/neonhorde/">reed-jim.github.io/neonhorde</a>. Both are made by IRONLOOP ("we", "us"). Some features below, such as Cloud Save, are not in every version.</p>
 
-  <h2>2. Information you give us</h2>
-  <p>None. The game has no sign-up, login, chat or forms. If you email us for support, we use your email address and
-  message only to answer you.</p>
+<h2>2. What the game sends while you play</h2>
+<p>The game uses these Google Firebase services. They start when you open the game and send data when you are online.</p>
+<dl>
+<div><dt>Firebase Analytics</dt><dd>What happens in the game: for example worlds started, won or lost, cards and upgrades picked, screens opened, and settings and language changed. It also collects an ID for this installation, the Android advertising ID where your device provides it, your device model, Android version, app version and language, and your approximate location, which Google works out from your IP address. We use this to see how the game is played and to balance it.</dd></div>
+<div><dt>Firebase Crashlytics</dt><dd>If the game crashes or has an error: what went wrong, the game events just before it, your device model, Android version, app version and language, and an installation ID. We use this to find and fix faults.</dd></div>
+<div><dt>Firebase Remote Config</dt><dd>An installation ID and basic app and device details, used to download game settings. We use this to adjust the balance without an update.</dd></div>
+</dl>
+<p>We do not add your name, email address or Google account to this data, and we do not use it to show you ads.</p>
 
-  <h2>3. Information collected automatically</h2>
-  <p>The game uses the following Google Firebase services, which collect data automatically while you play:</p>
-  <table>
-    <tr><th>Service</th><th>What it collects</th><th>Why</th></tr>
-    <tr>
-      <td>Firebase Analytics</td>
-      <td>Anonymous gameplay events (for example: level started or finished, tutorial progress, language changed),
-      an app-instance identifier, and, where your device makes it available, the Android advertising ID; device
-      model, operating system version, app version, language, and approximate country (derived from your IP
-      address, which is not stored by us).</td>
-      <td>To understand how the game is played and balance its difficulty.</td>
-    </tr>
-    <tr>
-      <td>Firebase Crashlytics</td>
-      <td>Crash and error reports: the error, the state of the app when it happened, device model, operating system
-      version, app version, and an installation identifier.</td>
-      <td>To find and fix crashes and bugs.</td>
-    </tr>
-    <tr>
-      <td>Firebase Remote Config</td>
-      <td>An app-instance identifier, used to download game settings (for example, difficulty tuning).</td>
-      <td>To adjust game balance without an update.</td>
-    </tr>
-  </table>
-  <p>This data is not linked to your name or any account, is not used for advertising, and is not sold or shared
-  with third parties for their own purposes. Google processes it on our behalf; see
-  <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy and security</a> and the
-  <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+<h2>3. Google Play Games and Cloud Save</h2>
+<p>When the game starts, it asks Google Play Games to sign you in. If you are signed in:</p>
+<ul>
+<li>The game shows your Play Games name in its settings, so you can see which account is used. We do not send that name to our own systems.</li>
+<li>Your progress is saved in your own Google account, so you can carry on after a reinstall or on another phone. This covers things like worlds won, unlocks, gear, upgrades and medals. Settings such as volume, graphics and language stay on your phone.</li>
+</ul>
+<p>Google also collects some data itself when you use Play Games, as its privacy policy describes.</p>
+<p>You can play without signing in. Your progress is then not saved to Google Play Games.</p>
 
-  <h2>4. Data stored on your device</h2>
-  <p>Your game progress, settings and statistics are saved locally on your device. They stay there and are removed
-  when you uninstall the game or clear its data.</p>
+<h2>4. What stays on your phone</h2>
+<p>Your progress and settings are stored on your phone. If Android backup is turned on, your phone may also include them in its own backup to your Google account.</p>
+<p>Reminders are optional and off until you turn them on. Your phone plans them itself; no server is involved.</p>
 
-  <h2>5. Purchases</h2>
-  <p>The game is bought through Google Play. Payment is handled entirely by Google; we do not receive your payment
-  details. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+<h2>5. Our website</h2>
+<ul>
+<li><b>Only if you say Yes:</b> the website uses Google Analytics through Firebase to count visits and clicks on the Google Play buttons. It sets cookies and collects the page you visit, your browser and device type, and your approximate location. Ad personalization is turned off.</li>
+<li><b>If you say No:</b> no analytics is loaded and nothing is counted.</li>
+<li>Your answer is remembered in your browser. To change it, clear this website's data in your browser and you will be asked again.</li>
+<li>The website is hosted by GitHub, which may log visitors' IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</li>
+</ul>
 
-  <h2>6. Data retention</h2>
-  <p>Firebase Analytics data is kept for up to 14 months and Crashlytics reports for up to 90 days, after which they
-  are deleted automatically.</p>
+<h2>6. Buying the game</h2>
+<p>Google Play handles all payments and any free trial. We do not receive your card or bank details.</p>
 
-  <h2>7. Your choices and rights</h2>
-  <ul>
-    <li>You can reset or delete your Android advertising ID in your device settings (Settings &rsaquo; Privacy &rsaquo; Ads).</li>
-    <li>Uninstalling the game stops all data collection and deletes the data stored on your device.</li>
-    <li>Depending on where you live (for example under the GDPR or CCPA), you may have the right to access, correct or
-    delete data about you. Because the data we receive is anonymous, we may need the app-instance details from your
-    device to find it; email us and we will help.</li>
-  </ul>
+<h2>7. If you email us</h2>
+<p>We use your email address and message only to answer you.</p>
 
-  <h2>8. Children</h2>
-  <p>The game is not directed at children under 13, and we do not knowingly collect personal information from
-  children. If you believe a child has provided personal information, contact us and we will delete it.</p>
+<h2>8. Who receives the data</h2>
+<p>Google provides Firebase, Google Play and Google Play Games. Its handling of data is described in <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy and security</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Google may process data in countries other than yours. We do not sell your data or give it to others for their own advertising.</p>
 
-  <h2>9. Contact</h2>
-  <p>IRONLOOP &mdash; email: <a href="mailto:nocoop527@gmail.com">nocoop527@gmail.com</a></p>
+<h2>9. How long it is kept</h2>
+<ul>
+<li>Analytics data from the game and the website: up to 14 months.</li>
+<li>Crash reports: up to 90 days.</li>
+<li>Your Cloud Save: until you delete it from your Google account.</li>
+</ul>
 
-  <h2>10. Changes to this policy</h2>
-  <p>We may update this policy when the game changes. The date at the top shows the latest version. Significant
-  changes will also be noted in the game's store listing.</p>
+<h2>10. Your choices</h2>
+<ul>
+<li><b>Stop the game's data collection:</b> uninstall the game. This also removes what it stored on your phone, but not your Cloud Save or a phone backup.</li>
+<li><b>Delete your Cloud Save:</b> delete the data of this one game in your Google Play Games profile. <a href="https://support.google.com/googleplay/answer/9130646" rel="noopener">Google explains the steps here</a>.</li>
+<li><b>Reset or delete your advertising ID:</b> use the Ads section in your phone's privacy settings.</li>
+<li><b>Ask us:</b> depending on where you live, for example under the GDPR or CCPA, you may have the right to see, correct or delete data about you, or to object to its use. Email us. Because the data does not carry your name, we may need details from your device to find it.</li>
+</ul>
 
-  <footer>&copy; 2026 IRONLOOP. Neon Horde: Tower Defense.</footer>
+<h2>11. Children</h2>
+<p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has given us personal information, email us and we will delete it.</p>
+
+<h2>12. Contact</h2>
+<p>IRONLOOP: <a href="mailto:nocoop527@gmail.com">nocoop527@gmail.com</a></p>
+
+<h2>13. Changes</h2>
+<p>We may update this policy when the game or the website changes. The date at the top shows the latest version.</p>
+
+<footer>© 2026 IRONLOOP. Rollhorde, for Android. Google Play is a trademark of Google LLC.</footer>
 </main>
 </body>
 </html>
