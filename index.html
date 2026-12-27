@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rollhorde: Tower Defense for Android</title>
-<meta name="description" content="Hold the core against a rolling horde of thousands. Twelve worlds, 29 guns, 200+ cards. Start with a free trial on Google Play.">
+<meta name="description" content="Hold the core against a rolling horde of thousands. Twelve worlds, 35 guns, 250+ cards. Start with a free trial on Google Play.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rollhorde">
 <meta property="og:url" content="https://reed-jim.github.io/neonhorde/">
@@ -138,6 +138,7 @@ footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-s
 @media(max-width:460px){.bar img{height:32px}.bar .btn{font-size:17px;padding:8px 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="gallery.css">
 </head>
 <body>
 <header class="bar top"><img src="img/name.webp" alt="Rollhorde"><a class="btn" href="https://play.google.com/store/apps/details?id=com.neonhorde.defense&amp;utm_source=website&amp;utm_campaign=top&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dtop" data-place="top">Open in Google Play</a></header>
@@ -173,6 +174,16 @@ footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-s
  </div>
 </section>
 
+<section class="wide" id="horde">
+ <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 10.5l2 1M15.500 10.500l-2 1M8.500 15.500h7"/></svg></span>
+ <div class="txt"><h2>Meet <em>the horde</em></h2>
+ <p>Every world has its own crowd, and special ones roll among them. One rises again from its ashes. One eats the others and grows.</p></div>
+ <!--row:horde-->
+ <div class="row pics"><figure><img src="art/codex_phoenix_foe.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Phoenix</figcaption></figure><figure><img src="art/codex_bomber.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Bomber</figcaption></figure><figure><img src="art/codex_snowball.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Snowball</figcaption></figure><figure><img src="art/codex_mirror.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Mirror</figcaption></figure><figure><img src="art/codex_glutton.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Glutton</figcaption></figure><figure><img src="art/codex_storm_cell.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Storm cell</figcaption></figure><figure><img src="art/codex_leaper.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Leaper</figcaption></figure><figure><img src="art/codex_warden.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Warden</figcaption></figure></div>
+ <a class="all" href="horde/">Meet the horde<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></a>
+ <!--/row-->
+</section>
+
 <section class="wide">
  <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M12 6l6 6-6 6"/></svg></span>
  <div class="txt"><h2>Know the enemy, <em>then pick your guns</em></h2>
@@ -187,14 +198,46 @@ footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-s
   <div class="lv" role="group" aria-label="Show the Pulse gun at level"><button aria-pressed="false">Lv 1</button><button aria-pressed="false">Lv 2</button><button aria-pressed="false">Lv 3</button><button aria-pressed="false">Lv 4</button><button aria-pressed="true">Lv 5</button></div>
  </div>
  <div class="txt"><h2>Upgrade a gun and <em>watch it change</em></h2>
- <p>There are 29 guns to unlock. In battle each one climbs through five levels, and you can see the difference on the map. Press the levels to see the Pulse grow.</p></div>
+ <p>In battle each gun climbs through five levels, and you can see the difference on the map. Press the levels to see the Pulse grow.</p></div>
 </section>
 
-<section class="wide">
+<section class="wide" id="guns">
+ <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M7 20v-5h8v5M9 15V9h4l8-4M13 12l8-4"/></svg></span>
+ <div class="txt"><h2>35 guns, <em>and some are secret</em></h2>
+ <p>Some burn, some freeze, some shove the crowd back up the road. One turns the horde against itself.</p></div>
+ <!--row:guns-->
+ <div class="row pics"><figure><img src="art/codex_pulse.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Pulse</figcaption></figure><figure><img src="art/codex_arc.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Arc</figcaption></figure><figure><img src="art/codex_nova.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Nova</figcaption></figure><figure><img src="art/codex_railgun.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Railgun</figcaption></figure><figure><img src="art/codex_laser.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Laser</figcaption></figure><figure><img src="art/codex_reaper.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Reaper</figcaption></figure><figure><img src="art/codex_seraph.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Seraph</figcaption></figure><figure><img src="art/codex_phoenix.webp" width="256" height="256" alt="" loading="lazy"><figcaption>Phoenix</figcaption></figure></div>
+ <a class="all" href="guns/">See the guns<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></a>
+ <!--/row-->
+</section>
+
+<section class="wide" id="clips">
+ <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg></span>
+ <div class="txt"><h2>Fire, lightning, <em>meteors and a black hole</em></h2>
+ <p>Straight from the game.</p></div>
+ <div class="clips">
+  <figure class="shot"><video data-src="img/clip-fire.mp4" poster="img/clip-fire.jpg" muted loop playsinline preload="none" aria-label="Four Flamers set a packed desert road alight"></video><figcaption><b>Fire</b></figcaption></figure>
+  <figure class="shot"><video data-src="img/clip-lightning.mp4" poster="img/clip-lightning.jpg" muted loop playsinline preload="none" aria-label="Arc guns chain lightning through a crowd on the lava bridge"></video><figcaption><b>Lightning</b></figcaption></figure>
+  <figure class="shot"><video data-src="img/clip-meteor.mp4" poster="img/clip-meteor.jpg" muted loop playsinline preload="none" aria-label="Meteors land in a crowd on a frozen bend"></video><figcaption><b>Meteor</b></figcaption></figure>
+  <figure class="shot"><video data-src="img/clip-hole.mp4" poster="img/clip-hole.jpg" muted loop playsinline preload="none" aria-label="A black hole pulls the crowd in, then bursts"></video><figcaption><b>Black hole</b></figcaption></figure>
+ </div>
+</section>
+
+<section class="wide" id="cards">
  <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="10" height="15" rx="2"/><path d="M10 3h8a2 2 0 012 2v12"/></svg></span>
- <div class="txt"><h2>200+ cards. <em>Keep one of three.</em></h2>
+ <div class="txt"><h2>250+ cards. <em>Keep one of three.</em></h2>
  <p>As the horde falls, you draw three cards and keep one. Cards work together, so a few good picks can turn a plain gun into something wild.</p></div>
  <figure class="shot"><img src="img/draft.jpg" width="1600" height="900" alt="Three upgrade cards to choose from during a battle" loading="lazy"></figure>
+ <!--row:cards-->
+ <div class="row cards">
+<article class="frame r0" data-r="0" data-g=""><i class="gem"></i><img src="art/card_range.webp" width="112" height="112" alt="" loading="lazy"><h3>Long sight</h3><p>Turret range <b>+12%</b>.</p><small><b>Common</b></small></article>
+<article class="frame r1" data-r="1" data-g=""><i class="gem"></i><img src="art/card_meteor.webp" width="112" height="112" alt="" loading="lazy"><h3>Magma core</h3><p>Meteor rocks <b>Burn</b> all they hit. Meteor recharges <b>20%</b> faster.</p><small><b>Rare</b></small></article>
+<article class="frame r5" data-r="5" data-g="Hex"><i class="gem"></i><img src="art/card_gun_hex.webp" width="112" height="112" alt="" loading="lazy"><h3>Hex rite</h3><p><b>Hex</b> fires <b>30%</b> faster.</p><small>Hex card<b>The Hollow</b></small></article>
+<article class="frame r2" data-r="2" data-g=""><i class="gem"></i><img src="art/card_gun_thumper.webp" width="112" height="112" alt="" loading="lazy"><h3>Shockwave</h3><p>Shoves push <b>60%</b> harder.</p><small><b>Epic</b></small></article>
+<article class="frame r3" data-r="3" data-g=""><i class="gem"></i><img src="art/card_nova.webp" width="112" height="112" alt="" loading="lazy"><h3>Blast core</h3><p>Every kill explodes, hitting the enemies round it.</p><small><b>Legendary</b></small></article>
+</div>
+ <a class="all" href="cards/">Open the card gallery<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></a>
+ <!--/row-->
 </section>
 
 <section class="wide">
@@ -253,6 +296,7 @@ const main=document.getElementById('main'),beam=main.querySelector('.beam'),part
 function light(){due=false;document.querySelector('.bar').classList.toggle('top',scrollY<innerHeight*.7);const y=innerHeight*.62-main.getBoundingClientRect().top;beam.style.setProperty('--lit',Math.max(0,Math.min(main.offsetHeight,y))+'px');for(const s of parts)s.classList.toggle('on',s.offsetTop+90<y)}
 const ask=()=>{if(!due){due=true;requestAnimationFrame(light)}};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);light();
 const film=document.querySelector('video');if(matchMedia('(prefers-reduced-motion:reduce)').matches){film.autoplay=false;film.pause()}else new IntersectionObserver(e=>e[0].isIntersecting?film.play().catch(()=>{}):film.pause()).observe(film);
+const clips=[...document.querySelectorAll('.clips video')];if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const eye=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:on})=>{if(on){v.src||(v.src=v.dataset.src);v.play().catch(()=>{})}else v.pause()}),{threshold:.25});clips.forEach(v=>eye.observe(v))}else clips.forEach(v=>{v.src=v.dataset.src;v.controls=true});
 const press=(box,fn)=>{const keys=[...box.querySelectorAll('button')];keys.forEach((b,i)=>b.onclick=()=>{keys.forEach((q,k)=>q.setAttribute('aria-pressed',k===i));fn(i,b)})};
 const gun=document.getElementById('gun');press(gun,i=>gun.querySelectorAll('img').forEach((p,k)=>p.classList.toggle('show',k===i)));
 const world=document.getElementById('world'),big=world.querySelector('.big img'),worlds=['img/world1.jpg','img/world2.jpg','img/world3.jpg','img/world4.jpg','img/world5.jpg','img/world6.jpg','img/world7.jpg','img/world8.jpg','img/world9.jpg','img/world10.jpg','img/world11.jpg','img/world12.jpg'];
