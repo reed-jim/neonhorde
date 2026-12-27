@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="../base.css">
 <link rel="stylesheet" href="../gallery.css">
 </head>
-<body class="gallery">
+<body class="gallery" data-page="guns">
 <header class="bar"><a class="home" href="../" aria-label="Rollhorde, main page"><img src="../img/name.webp" alt="Rollhorde"></a><nav aria-label="Galleries"><a href="../cards/">Cards</a><a href="./" aria-current="page">Guns</a><a href="../horde/">Horde</a></nav><a class="btn" href="https://play.google.com/store/apps/details?id=com.neonhorde.defense&amp;utm_source=website&amp;utm_campaign=guns_top&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dguns_top" data-place="guns_top">Try for Free now</a></header>
 <main>
 <div class="intro"><h1>35 guns, <em>and some are secret</em></h1><p>Take up to six into a battle. Each one climbs through five levels while you fight, and it looks different at each.</p></div>
@@ -68,21 +68,7 @@
 <div class="end"><h2>Play the first part for free.</h2><a class="btn big" href="https://play.google.com/store/apps/details?id=com.neonhorde.defense&amp;utm_source=website&amp;utm_campaign=guns_end&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dguns_end" data-place="guns_end"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z" fill="currentColor"/></svg>Try for Free now</a></div>
 </main>
 <footer>Rollhorde, for Android. All pictures are from the game. Google Play is a trademark of Google LLC. <a class="priv" href="../privacy/">Privacy Policy</a></footer>
-<div class="consent" role="region" aria-label="Visit counting" hidden><p>May we count your visit? Uses Google Analytics cookies. <a class="priv" href="../privacy/">Privacy</a></p><button data-v="no">No</button><button data-v="yes">Yes</button></div>
-<script>
-// Counting with Firebase: the web app "Rollhorde web page" in the project neon-horde (this is public, not a password). Without a measurementId nothing is loaded, asked or sent.
-const FIREBASE={apiKey:'AIzaSyDZFiME7kAYKXcFro9TUJeUQEv6XWG63B8',authDomain:'neon-horde.firebaseapp.com',projectId:'neon-horde',storageBucket:'neon-horde.firebasestorage.app',messagingSenderId:'304868836573',appId:'1:304868836573:web:f185529e0d11e534a5c734',measurementId:'G-Y91K6WHYHW'};
-let send=null;const waiting=[],consent=document.querySelector('.consent');
-const count=(name,data)=>send?send(name,data):waiting.length<20&&waiting.push([name,data]);
-async function start(){try{const from='https://www.gstatic.com/firebasejs/13.5.1/';
-const [{initializeApp},A]=await Promise.all([import(from+'firebase-app.js'),import(from+'firebase-analytics.js')]);
-if(!await A.isSupported())return;const an=A.initializeAnalytics(initializeApp(FIREBASE),{config:{allow_google_signals:false,allow_ad_personalization_signals:false}});
-send=(name,data)=>A.logEvent(an,name,{...data,transport_type:'beacon'});waiting.splice(0).forEach(w=>send(...w))}catch(e){console.warn('No counting:',e.message)}}
-const remember=v=>{try{localStorage.setItem('count',v)}catch{}},before=()=>{try{return localStorage.getItem('count')}catch{return null}};
-if(FIREBASE.measurementId&&location.protocol!=='file:'){
-for(const type of ['click','auxclick'])document.addEventListener(type,e=>{const a=e.target.closest('a[data-place]');if(a&&(type==='click'||e.button===1))count('play_store_click',{place:a.dataset.place})});
-const was=before();if(was==='yes')start();else if(was!=='no')consent.hidden=false;
-consent.onclick=e=>{const v=e.target.dataset.v;if(!v)return;remember(v);consent.hidden=true;if(v==='yes')start();else waiting.length=0}}
-</script>
+<div class="consent" role="region" aria-label="Visit counting" hidden><p>We count visits with Google Analytics cookies. Is that okay? <a class="priv" href="../privacy/">Privacy</a></p><button data-v="no">No</button><button data-v="yes">Yes</button></div>
+<script src="../count.js"></script>
 </body>
 </html>

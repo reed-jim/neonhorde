@@ -275,23 +275,9 @@ footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-s
 </section>
 </main>
 <footer>Rollhorde, for Android. It used to be called Neon Horde. All pictures are from the game. Google Play is a trademark of Google LLC. <a class="priv" href="https://reed-jim.github.io/neonhorde/privacy/">Privacy Policy</a></footer>
-<div class="consent" role="region" aria-label="Visit counting" hidden><p>May we count your visit? Uses Google Analytics cookies. <a class="priv" href="https://reed-jim.github.io/neonhorde/privacy/">Privacy</a></p><button data-v="no">No</button><button data-v="yes">Yes</button></div>
+<div class="consent" role="region" aria-label="Visit counting" hidden><p>We count visits with Google Analytics cookies. Is that okay? <a class="priv" href="https://reed-jim.github.io/neonhorde/privacy/">Privacy</a></p><button data-v="no">No</button><button data-v="yes">Yes</button></div>
 
 <script>
-// Counting with Firebase: the web app "Rollhorde web page" in the project neon-horde (this is public, not a password). Without a measurementId nothing is loaded, asked or sent.
-const FIREBASE={apiKey:'AIzaSyDZFiME7kAYKXcFro9TUJeUQEv6XWG63B8',authDomain:'neon-horde.firebaseapp.com',projectId:'neon-horde',storageBucket:'neon-horde.firebasestorage.app',messagingSenderId:'304868836573',appId:'1:304868836573:web:f185529e0d11e534a5c734',measurementId:'G-Y91K6WHYHW'};
-let send=null;const waiting=[],consent=document.querySelector('.consent');
-const count=(name,data)=>send?send(name,data):waiting.length<20&&waiting.push([name,data]);
-async function start(){try{const from='https://www.gstatic.com/firebasejs/13.5.1/';
-const [{initializeApp},A]=await Promise.all([import(from+'firebase-app.js'),import(from+'firebase-analytics.js')]);
-if(!await A.isSupported())return;const an=A.initializeAnalytics(initializeApp(FIREBASE),{config:{allow_google_signals:false,allow_ad_personalization_signals:false}});
-send=(name,data)=>A.logEvent(an,name,{...data,transport_type:'beacon'});waiting.splice(0).forEach(w=>send(...w))}catch(e){console.warn('No counting:',e.message)}}
-const remember=v=>{try{localStorage.setItem('count',v)}catch{}},before=()=>{try{return localStorage.getItem('count')}catch{return null}};
-if(FIREBASE.measurementId&&location.protocol!=='file:'){
-for(const type of ['click','auxclick'])document.addEventListener(type,e=>{const a=e.target.closest('a[data-place]');if(a&&(type==='click'||e.button===1))count('play_store_click',{place:a.dataset.place})});
-const was=before();if(was==='yes')start();else if(was!=='no')consent.hidden=false;
-consent.onclick=e=>{const v=e.target.dataset.v;if(!v)return;remember(v);consent.hidden=true;if(v==='yes')start();else waiting.length=0}}
-
 const main=document.getElementById('main'),beam=main.querySelector('.beam'),parts=[...main.querySelectorAll('section')];let due=false;
 function light(){due=false;document.querySelector('.bar').classList.toggle('top',scrollY<innerHeight*.7);const y=innerHeight*.62-main.getBoundingClientRect().top;beam.style.setProperty('--lit',Math.max(0,Math.min(main.offsetHeight,y))+'px');for(const s of parts)s.classList.toggle('on',s.offsetTop+90<y)}
 const ask=()=>{if(!due){due=true;requestAnimationFrame(light)}};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);light();
@@ -302,5 +288,6 @@ const gun=document.getElementById('gun');press(gun,i=>gun.querySelectorAll('img'
 const world=document.getElementById('world'),big=world.querySelector('.big img'),worlds=['img/world1.jpg','img/world2.jpg','img/world3.jpg','img/world4.jpg','img/world5.jpg','img/world6.jpg','img/world7.jpg','img/world8.jpg','img/world9.jpg','img/world10.jpg','img/world11.jpg','img/world12.jpg'];
 press(world.querySelector('.picks'),(i,b)=>{big.src=worlds[i];big.alt=b.title;world.querySelector('.say b').textContent=b.title;world.querySelector('.say span').textContent=b.dataset.say});
 </script>
+<script src="count.js"></script>
 </body>
 </html>
