@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rollhorde: Tower Defense for Android</title>
-<meta name="description" content="Hold the core against a rolling horde of thousands. Twelve worlds, 29 guns, 200+ cards. Try for free now on Google Play.">
+<meta name="description" content="Hold the core against a rolling horde of thousands. Twelve worlds, 29 guns, 200+ cards. Start with a free trial on Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rollhorde">
+<meta property="og:url" content="https://reed-jim.github.io/neonhorde/">
+<meta property="og:title" content="Rollhorde: Tower Defense for Android">
+<meta property="og:description" content="Thousands of enemies come rolling down the road. Build your guns and hold them back. Free trial on Google Play.">
+<meta property="og:image" content="https://reed-jim.github.io/neonhorde/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A gun fires at a giant iron ball with one burning eye">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://reed-jim.github.io/neonhorde/">
 <meta name="theme-color" content="#0b0a0c">
 <link rel="icon" href="img/icon.png">
 <style>
@@ -43,6 +54,10 @@ p b,figcaption b{color:var(--text);font-weight:600}
 .hero p{font-size:clamp(19px,1.5vw,23px);color:#ddd2bf;margin:14px 0 28px;max-width:42ch}
 .hero p.terms{font-size:18px;color:var(--soft);margin:16px 0 0}
 
+.hero .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px}
+.see{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:21px;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
+.see:hover{color:var(--gold)}
+
 main{position:relative}
 .beam{position:absolute;left:calc(var(--rail)/2 - 1px);top:0;bottom:0;width:2px;background:#2a241d}
 .beam i{position:absolute;inset:0 0 auto;height:var(--lit,0px);background:linear-gradient(#e8b76500,var(--gold) 220px)}
@@ -61,6 +76,13 @@ section p{margin-top:16px}
 .pair{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(0,1.341fr);gap:clamp(14px,2vw,28px);max-width:1240px}
 .pair.even{grid-template-columns:repeat(2,minmax(0,1fr))}
 figcaption{padding:12px 16px 14px;font-size:19px;color:var(--soft);border-top:1px solid var(--line)}
+
+/* the trailer: a picture that opens YouTube, so nothing of YouTube loads with the page */
+.film{position:relative;display:block;text-decoration:none}
+.film img{transition:transform .5s}
+.film:hover img{transform:scale(1.025)}
+.film .btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.film:hover .btn{filter:brightness(1.12)}
 
 /* the twelve worlds */
 .world{max-width:1240px}
@@ -126,13 +148,20 @@ footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-s
   <img class="name" src="img/name.webp" alt="Rollhorde">
   <h1>Thousands of enemies. One core.</h1>
   <p>A tower defense game for Android. The horde comes rolling down the road. Build your guns and hold it back.</p>
-  <a class="btn big" href="https://play.google.com/store/apps/details?id=com.neonhorde.defense&amp;utm_source=website&amp;utm_campaign=first_screen&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dfirst_screen" data-place="first_screen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z" fill="currentColor"/></svg>Try for Free now</a>
-  <p class="terms">On Google Play. Plays offline.</p>
+  <div class="go"><a class="btn big" href="https://play.google.com/store/apps/details?id=com.neonhorde.defense&amp;utm_source=website&amp;utm_campaign=first_screen&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dfirst_screen" data-place="first_screen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z" fill="currentColor"/></svg>Try for Free now</a><a class="see" href="#trailer">See the trailer</a></div>
+  <p class="terms">Free trial on Google Play. Plays offline.</p>
  </div>
 </div>
 
 <main id="main">
 <div class="beam" aria-hidden="true"><i></i></div>
+
+<section class="wide" id="trailer">
+ <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>
+ <div class="txt"><h2>See it roll <em>in 29 seconds</em></h2>
+ <p>Fire, lasers, a meteor, a black hole and one very big boss.</p></div>
+ <a class="film shot" href="https://youtu.be/90JGl-L2_5U" target="_blank" rel="noopener"><img src="img/trailer.jpg" width="1600" height="900" alt="A battle on a desert road: guns burn a packed crowd of rolling enemies" loading="lazy"><span class="btn"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z" fill="currentColor"/></svg>Watch on YouTube</span></a>
+</section>
 
 <section class="wide">
  <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span>
@@ -147,7 +176,7 @@ footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-s
 <section class="wide">
  <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M12 6l6 6-6 6"/></svg></span>
  <div class="txt"><h2>Know the enemy, <em>then pick your guns</em></h2>
- <p>Before you land, the game names what is waiting and marks the guns that work well there. Choose up to six guns and two skills, or let Auto pick do it.</p></div>
+ <p>Before you land, the game names what is waiting and marks the guns that work well there. Choose up to six guns and two skills, like a meteor or a black hole, or let Auto pick do it.</p></div>
  <figure class="shot"><img src="img/loadout.jpg" width="1600" height="900" alt="Choose your guns: a grid of gun cards, some marked Good here, with skills below" loading="lazy"></figure>
 </section>
 
@@ -198,11 +227,11 @@ footer{padding:26px var(--pad) 40px calc(var(--rail) + 8px);color:#978b77;font-s
 <section class="last">
  <span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 10-8 10-8-10z"/></svg></span>
  <div class="txt"><h2>The core is the last light.</h2>
- <ul><li>Try for free first</li><li>Plays offline</li><li>Leave mid-battle and carry on later</li><li>Cloud Save with Google Play Games</li><li>English, Deutsch, Français, Español, Português, 日本語</li></ul></div>
+ <ul><li>Play the first part for free, then keep going from where you are</li><li>Plays offline</li><li>Leave mid-battle and carry on later</li><li>Cloud Save with Google Play Games</li><li>English, Deutsch, Français, Español, Português, 日本語</li></ul></div>
  <a class="btn big" href="https://play.google.com/store/apps/details?id=com.neonhorde.defense&amp;utm_source=website&amp;utm_campaign=bottom&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dbottom" data-place="bottom"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z" fill="currentColor"/></svg>Try for Free now</a>
 </section>
 </main>
-<footer>Rollhorde, for Android. All pictures are from the game. Google Play is a trademark of Google LLC. <a class="priv" href="https://reed-jim.github.io/neonhorde/privacy/">Privacy Policy</a></footer>
+<footer>Rollhorde, for Android. It used to be called Neon Horde. All pictures are from the game. Google Play is a trademark of Google LLC. <a class="priv" href="https://reed-jim.github.io/neonhorde/privacy/">Privacy Policy</a></footer>
 <div class="consent" role="region" aria-label="Visit counting" hidden><p>May we count your visit? Uses Google Analytics cookies. <a class="priv" href="https://reed-jim.github.io/neonhorde/privacy/">Privacy</a></p><button data-v="no">No</button><button data-v="yes">Yes</button></div>
 
 <script>
