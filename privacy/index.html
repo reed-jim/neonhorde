@@ -31,17 +31,16 @@ dl{margin-top:14px;border-top:1px solid #3a3024}
 dl div{padding:14px 0;border-bottom:1px solid #3a3024}
 dt{font-weight:700;color:#f5eddc}
 footer{margin-top:52px;color:#978b77;font-size:18px}
-#count{font:inherit;font-weight:700;min-height:44px;padding:6px 16px;margin:6px 6px 6px 0;background:#241d14;color:#f0b95a;border:1px solid #8a6231;cursor:pointer}#count[hidden]{display:none}
 </style>
 </head>
 <body>
 <main>
 <a class="name" href="../"><img src="../img/name.webp" alt="Rollhorde, to the start page"></a>
 <h1>Privacy Policy</h1>
-<p class="meta">Rollhorde (formerly Neon Horde: Tower Defense), by IRONLOOP. Last updated: December 27, 2026</p>
+<p class="meta">Rollhorde (formerly Neon Horde: Tower Defense), by IRONLOOP. Last updated: December 30, 2026</p>
 
 <div class="box">
-<p><b>In short:</b> Rollhorde has no ads, and you do not need an account to play. The game sends usage and crash data to Google Firebase so we can fix problems and balance the game. If you sign in to Google Play Games, your progress is also saved in your own Google account. Our website counts visits with Google Analytics unless you say No. We never sell your data.</p>
+<p><b>In short:</b> Rollhorde has no ads, and you do not need an account to play. The game sends usage and crash data to Google Firebase so we can fix problems and balance the game. If you sign in to Google Play Games, your progress is also saved in your own Google account. Our website no longer counts visits. We never sell your data.</p>
 </div>
 
 <h2>1. What this policy covers</h2>
@@ -71,10 +70,7 @@ footer{margin-top:52px;color:#978b77;font-size:18px}
 
 <h2>5. Our website</h2>
 <ul>
-<li><b>What is counted:</b> the website uses Google Analytics to see which pages and sections people look at, how far they scroll, how long they stay, and what they press, such as cards, filters and the Google Play buttons. It also collects your browser and device type, the site you came from, and your approximate location. Google Analytics sets cookies for this. Ad personalization is turned off, and we do not use this data for ads.</li>
-<li><b>In the EU, Iceland, Liechtenstein, Norway, the UK and Switzerland:</b> Google Analytics sets no cookies until you say Yes. Before that, it only receives counts without cookies.</li>
-<li><b>If you say No,</b> or your browser sends the Global Privacy Control signal: counting stops, its cookies are deleted, and nothing more is sent.</li>
-<li><b>Change your answer at any time:</b> <button type="button" id="count" hidden></button> <span id="state">Your answer is remembered in your browser. Clear this website's data to be asked again.</span></li>
+<li>The website does not count visits and sets no cookies. Until December 30, 2026 it used Google Analytics. Cookies from that time may still be in your browser: clear this website's data to remove them.</li>
 <li>The website is hosted by GitHub, which may log visitors' IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</li>
 </ul>
 
@@ -89,7 +85,7 @@ footer{margin-top:52px;color:#978b77;font-size:18px}
 
 <h2>9. How long it is kept</h2>
 <ul>
-<li>Analytics data from the game and the website: up to 14 months.</li>
+<li>Analytics data from the game, and from the website before December 30, 2026: up to 14 months.</li>
 <li>Crash reports: up to 90 days.</li>
 <li>Your Cloud Save: until you delete it from your Google account.</li>
 </ul>
@@ -113,12 +109,5 @@ footer{margin-top:52px;color:#978b77;font-size:18px}
 
 <footer>© 2026 IRONLOOP. Rollhorde, for Android. Google Play is a trademark of Google LLC.</footer>
 </main>
-<script>
-// The visitor's answer on counting, kept in the browser and read by ../count.js
-const key=document.getElementById('count'),state=document.getElementById('state'),ID='G-Y91K6WHYHW';
-const show=()=>{const no=localStorage.getItem('count')==='no'||navigator.globalPrivacyControl===true&&localStorage.getItem('count')!=='yes';key.textContent=no?'Allow counting':'Stop counting my visits';state.textContent=no?'Your visits are not counted.':'Your visits may be counted.';key.hidden=false};
-key.onclick=()=>{const no=key.textContent!=='Allow counting';localStorage.setItem('count',no?'no':'yes');if(no)for(const c of document.cookie.split('; ')){const n=c.split('=')[0];if(n.startsWith('_ga'))for(const d of ['',';domain='+location.hostname,';domain=.'+location.hostname])document.cookie=n+'=;max-age=0;path=/'+d}show()};
-try{show()}catch{}
-</script>
 </body>
 </html>
